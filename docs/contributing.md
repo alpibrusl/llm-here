@@ -68,7 +68,7 @@ File at [alpibrusl/llm-here/issues](https://github.com/alpibrusl/llm-here/issues
 
 ## Security disclosures
 
-**Do not file security issues publicly.** Email `alfonso@elumobility.com` with `[llm-here security]` in the subject. See [Security](security.md) for the full policy.
+**Do not file security issues publicly.** Email `alfonso@alpibru.com` with `[llm-here security]` in the subject. See [Security](security.md) for the full policy.
 
 ## Code of conduct
 

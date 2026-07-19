@@ -22,7 +22,7 @@
 
 For security issues that should not be public:
 
-- Email: **alfonso@elumobility.com** with `[llm-here security]` in the subject.
+- Email: **alfonso@alpibru.com** with `[llm-here security]` in the subject.
 - Expect an initial acknowledgement within 7 days.
 - Coordinated disclosure preferred; CVE requests welcome.
 
