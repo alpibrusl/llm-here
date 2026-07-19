@@ -187,7 +187,7 @@ See [CHANGELOG.md](CHANGELOG.md) for the full history and [the docs roadmap page
 - **Per-call timeouts** with child-kill on expiry (no zombie processes).
 - **No ambient env-var reads for tool-use permissions.** `--dangerous-claude` is per-invocation; llm-here does not silently opt in.
 
-Report security issues to `alfonso@elumobility.com` with `[llm-here security]` in the subject. Full policy in [SECURITY.md](SECURITY.md).
+Report security issues to `alfonso@alpibru.com` with `[llm-here security]` in the subject. Full policy in [SECURITY.md](SECURITY.md).
 
 ## Related projects
 
